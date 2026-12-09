@@ -36,4 +36,4 @@ I design, build and deploy **AI-powered web applications** end to end: Flask bac
 
 ## More work
 
-Machine-learning notebooks and earlier projects: [Phishing-URL-Detection](https://github.com/kistapuram/Phishing-URL-Detection), [ML-Based-Fake-News-Detection](https://github.com/kistapuram/ML-Based-Fake-News-Detection), [Sentimental_Analysis](https://github.com/kistapuram/Sentimental_Analysis), [LungCancerPrediction2](https://github.com/kistapuram/LungCancerPrediction2), [V-Pay](https://github.com/kistapuram/V-Pay) (MERN wallet), [SMART_INTERVIEW_PANEL](https://github.com/kistapuram/SMART_INTERVIEW_PANEL) and [trending-courses-app](https://github.com/kistapuram/trending-courses-app).
+Machine-learning and web projects from earlier: [Phishing-URL-Detection](https://github.com/kistapuram/Phishing-URL-Detection), [ML-Based-Fake-News-Detection](https://github.com/kistapuram/ML-Based-Fake-News-Detection), [Sentimental_Analysis](https://github.com/kistapuram/Sentimental_Analysis), [SMART_INTERVIEW_PANEL](https://github.com/kistapuram/SMART_INTERVIEW_PANEL) and [trending-courses-app](https://github.com/kistapuram/trending-courses-app).
